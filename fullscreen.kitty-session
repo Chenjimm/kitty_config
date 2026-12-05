@@ -1,0 +1,6 @@
+# Fullscreen startup, equivalent to Alacritty's startup_mode = "Fullscreen".
+# kitty has no kitty.conf option for this, so it is done via a session file
+# referenced by startup_session in kitty.conf.
+os_window_state fullscreen
+# Create the initial window running the default shell.
+launch
